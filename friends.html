@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Camp'Connect - Espace Utilisateur</title>
+    <link rel="stylesheet" href="style.css">
+    <script defer src="contacts.js"></script>
+</head>
+<body>
+    <h1>Camp'Connect</h1>
+    
+    <div class="actions">
+        <button onclick="window.location.href='Index.html'">Accueil</button>
+        <button onclick="window.location.href='dashboard.html'">Messages</button>
+    </div>
+    
+    <div class="page-container">
+        
+        <main class="main-content">
+            <h2>Liste de contacts</h2>
+            <div id="contacts-container" class="contacts-grid">
+                <p class="loading">Chargement des contacts...</p>
+            </div>
+        </main>
+
+        <aside class="connected-users-sidebar">
+            <h3>Utilisateurs connectés <span id="online-count" class="badge-count">0</span></h3>
+            <ul id="online-users-list" class="users-list">
+                <li class="loading-item">Chargement...</li>
+            </ul>
+        </aside>
+
+    </div>
+</body>
+</html>

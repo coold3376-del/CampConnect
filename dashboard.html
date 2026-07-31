@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Camp'Connect - Espace Utilisateur</title>
+    <link rel="stylesheet" href="style.css">
+    <script defer src="script.js"></script>
+</head>
+
+<body>
+    <h1>Camp'Connect</h1>
+
+    <button onclick="window.location.href='wellc.html'">Acceuil</button>
+    <button onclick="window.location.href='friends.html'">contacts</button>
+
+    <div id="recipient-phone">
+        <label for="phone-input">Destinataire :</label>
+        <input type="tel" id="phone-input" name="phone" placeholder="+33 6 12 34 56 78">
+    </div>
+
+    <div id="message-area">
+        <label for="message-input">Nouveau Message :</label>
+        <textarea id="message-input" name="message" rows="6" placeholder="Écris ton message ici..."></textarea>
+    </div>
+
+    <div id="received-messages">
+        <label for="received-input">Messages reçus :</label>
+        <textarea id="received-input" name="received" rows="6" placeholder="Ici s'affichent les messages reçus..."
+            readonly></textarea>
+    </div>
+
+    <div id="actions">
+        <button type="button" id="send-button">Envoyer</button>
+        <button type="button" id="attach-button">Joindre un fichier</button>
+        <button type="button" id="clear-button">Effacer</button>
+    </div>
+</body>
+
+</html>
